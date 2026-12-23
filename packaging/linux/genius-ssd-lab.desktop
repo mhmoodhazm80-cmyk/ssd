@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Genius SSD Lab
+Name[ar]=جينس SSD Lab
+Comment=Native C SSD Diagnostic, 54-Script Repair & Full Rewrite Suite
+Exec=pkexec /usr/bin/genius-ssd-lab
+Icon=genius-ssd-lab
+Terminal=false
+Type=Application
+Categories=System;Utility;HardwareSettings;

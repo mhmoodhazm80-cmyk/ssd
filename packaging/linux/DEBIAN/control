@@ -1,0 +1,8 @@
+Package: genius-ssd-lab
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Depends: libgtk-3-0, smartmontools, hdparm, nvme-cli, gdisk, parted, ntfs-3g
+Maintainer: Mahmoud Hazem <genius-ssd-lab@local>
+Description: Genius SSD Lab native C + GTK3 diagnostic, 54-script adaptive repair, and raw rewrite suite.

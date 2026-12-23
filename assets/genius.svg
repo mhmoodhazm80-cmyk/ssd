@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" rx="36" fill="#0D1117"/>
+  <polygon points="128,24 218,76 218,180 128,232 38,180 38,76" fill="#161B22" stroke="#30363D" stroke-width="6"/>
+  <g stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none">
+    <line x1="92" y1="92" x2="62" y2="62"/>
+    <line x1="128" y1="84" x2="128" y2="44"/>
+    <line x1="164" y1="92" x2="194" y2="62"/>
+    <line x1="92" y1="164" x2="62" y2="194"/>
+    <line x1="128" y1="172" x2="128" y2="212"/>
+    <line x1="164" y1="164" x2="194" y2="194"/>
+    <line x1="84" y1="128" x2="48" y2="128"/>
+    <line x1="172" y1="128" x2="208" y2="128"/>
+  </g>
+  <rect x="88" y="88" width="80" height="80" rx="12" fill="#0B0F14" stroke="#3B82F6" stroke-width="6"/>
+  <rect x="104" y="104" width="20" height="20" rx="3" fill="#E2E8F0"/>
+  <rect x="132" y="104" width="20" height="20" rx="3" fill="#3B82F6"/>
+  <rect x="104" y="132" width="20" height="20" rx="3" fill="#3B82F6"/>
+  <rect x="132" y="132" width="20" height="20" rx="3" fill="#E2E8F0"/>
+</svg>
